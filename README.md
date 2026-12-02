@@ -7,11 +7,13 @@
 
 ## 在线预览
 
-部署到 GitHub Pages 后访问：
+已发布在 GitHub Pages：
 
 ```
-https://<你的用户名>.github.io/christmas-tree-v17.6/
+https://wkknp.github.io/christmas-tree-v17.6/
 ```
+
+仓库：https://github.com/WKKNP/christmas-tree-v17.6
 
 ## 本地打开
 
