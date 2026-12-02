@@ -162,6 +162,16 @@
   </div>
 </div>
 
+<script>
+  // watchdog: if the WebGL scene never booted (CDN blocked / WebGL disabled), say so instead of a blank page
+  setTimeout(function () {
+    if (!window.__ct) {
+      document.getElementById('loader').classList.add('done');
+      document.getElementById('error').classList.add('show');
+    }
+  }, 12000);
+</script>
+
 <script type="importmap">
 {
   "imports": {
